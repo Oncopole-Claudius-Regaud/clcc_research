@@ -1,1 +1,1 @@
-version stable #1
+nouvelle version stable
